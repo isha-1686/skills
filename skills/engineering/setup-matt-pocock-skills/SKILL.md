@@ -112,11 +112,11 @@ The block:
 [one-line summary of layout — "single-context" or "multi-context"]. See `docs/agents/domain.md`.
 ```
 
-Then write the three docs files using the seed templates in this skill folder as a starting point:
+Then write the three docs files using the seed templates in this skill folder as a starting point: `triage-labels.md`, `domain.md`, and whichever single issue-tracker template matches the choice made in Section A above.
 
-- [issue-tracker-github.md](./issue-tracker-github.md) — GitHub issue tracker
-- [issue-tracker-gitlab.md](./issue-tracker-gitlab.md) — GitLab issue tracker
-- [issue-tracker-local.md](./issue-tracker-local.md) — local-markdown issue tracker
+- [issue-tracker-github.md](./issue-tracker-github.md) — if GitHub was chosen
+- [issue-tracker-gitlab.md](./issue-tracker-gitlab.md) — if GitLab was chosen
+- [issue-tracker-local.md](./issue-tracker-local.md) — if local markdown was chosen
 - [triage-labels.md](./triage-labels.md) — label mapping
 - [domain.md](./domain.md) — domain doc consumer rules + layout
 
